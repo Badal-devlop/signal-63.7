@@ -1,0 +1,169 @@
+GAME TITLE: SIGNAL
+
+GENRE: Post-apocalyptic open-world survival + strategic multiplayer + puzzle-gated combat
+
+ELEVATOR PITCH:
+In a world destroyed by signal warfare, communication is the only power left. Players control radio towers that broadcast Signals — the currency of survival. You can't fight anyone until you find them, and you can't find them until you solve a puzzle. Every alliance, betrayal, and battle happens over radio.
+
+——————————————————————————————
+WORLD & SETTING
+——————————————————————————————
+The world is a collapsed civilization — ruined cities, dead highways, underground bunkers, irradiated wastelands. The apocalypse was caused by a Signal War: weaponized broadcast frequencies that destroyed infrastructure and fractured human minds. Now, whoever controls the strongest signal controls everything.
+
+The map is large and open. Players start with nothing — just a broken radio on their back and no territory. The map contains:
+- Abandoned radio towers (capturable)
+- Dead Zone wilderness (exploration/scavenging)
+- Ruins with loot caches guarded by Tower Sentinels
+- Underground bunkers (resource-rich but isolation raises Static Level)
+- Remnant Broadcast points (rare hidden collectibles that restore sanity)
+- The Central Frequency Tower (endgame objective, located at map center)
+
+——————————————————————————————
+PLAYER IDENTITY — THE FREQUENCY SYSTEM
+——————————————————————————————
+Every player has a unique FM frequency (e.g. FM 67.3). This IS their identity. It's how they're found, how they communicate, how they're attacked. Your frequency is public once you're discovered. Guard it.
+
+Players are invisible on the map by default. You do not appear on anyone's radar unless you broadcast. Broadcasting = power AND vulnerability.
+
+——————————————————————————————
+PHASE 1 — DRIFTER START
+——————————————————————————————
+New players spawn as Drifters. No tower, no territory. First goal: claim a tower by reaching it and completing an Entry Puzzle (a circuit rewiring puzzle — route power through correct nodes before overload, under 3 minutes). Claiming a tower assigns the player their permanent FM frequency.
+
+——————————————————————————————
+EXPLORATION & SCAVENGING — THE DEAD ZONE
+——————————————————————————————
+Players leave their tower to explore the wasteland solo. The Dead Zone is dangerous and filled with AI enemies:
+
+AI ENEMY TYPE 1 — STATIC FEEDERS:
+Blind creatures that hunt entirely by sound. The player's radio emits a faint constant hum. If the player broadcasts anything (trades, calls allies, runs signal detection) while near a Feeder, they will immediately swarm. Players must go completely radio-silent around Feeders. Forces a choice: call for help and risk being swarmed, or handle it alone.
+
+AI ENEMY TYPE 2 — FREQUENCY WRAITHS:
+Former soldiers whose minds broke from signal overexposure. They move erratically and mimic player behavior — they broadcast fake friendly signals to lure players close, then attack. Players learn to recognize patterns in fake vs real signals. They teach paranoia. Encountering them at high Static Levels causes players to misidentify them as real players.
+
+AI ENEMY TYPE 3 — TOWER SENTINELS:
+Mechanical guardians protecting abandoned towers and loot caches. They patrol fixed routes but adapt — if the same player has attacked one before, the next Sentinel moves faster and has tighter detection range. Each Sentinel killed drops rare upgrade parts. They respawn and remember.
+
+——————————————————————————————
+THE STATIC LEVEL — SANITY SYSTEM
+——————————————————————————————
+One single bar. Not hunger, not sleep, not thirst. Just Static — the psychological noise building in a player's head from isolation, signal exposure, and survival stress.
+
+STATIC INCREASES FROM:
+- Being alone in the Dead Zone for extended time
+- Hearing Frequency Wraiths mimic human voices
+- Losing an ally or being betrayed
+- Failing a puzzle under time pressure
+- Spending too long in underground bunkers (no signal = deep isolation)
+- Being jammed or attacked
+
+STATIC DECREASES FROM:
+- Returning to your home tower
+- Making genuine contact with a real player (even a short exchange)
+- Finding a Remnant Broadcast (rare collectibles of pre-apocalypse music, news, voices)
+- Successfully completing a build at your base
+- Winning a combat encounter
+
+WHEN STATIC MAXES OUT (player does NOT die):
+- Hallucinated signals appear on the dial — indistinguishable from real players, but fake
+- Enemies appear to come from wrong directions
+- Building UI glitches — walls placed appear reinforced but aren't
+- Frequency Wraiths become harder to identify as fake
+- The player can still play but cannot fully trust their own perception
+
+CURE: Human contact with a verified real player OR finding a Remnant Broadcast. This mechanic drives players back toward social interaction organically — not through a forced mechanic, but through fear.
+
+——————————————————————————————
+BASE BUILDING — THREE LAYERS
+——————————————————————————————
+
+LAYER 1 — STRUCTURAL (Minecraft-inspired freeform building):
+Players place walls, floors, roofs, barriers using scavenged materials.
+- Wood: cheapest, burns, easy to break
+- Concrete: stops bullets, slow to build
+- Metal: conducts electricity (needed for powered systems) but attracts Static Feeders during electrical storms
+- Reinforced Glass (found in hospital ruins): see-through for defenders, opaque for attackers
+- Steel Plating (found in factories): maximum durability
+Each base layout is completely unique. Players design chokepoints, hidden rooms, escape tunnels. Blackboards (found in school ruins) can display drawn raid plans visible to allied players visiting the base.
+
+LAYER 2 — SIGNAL INFRASTRUCTURE (Clash of Clans-inspired strategic layer):
+- Relay Towers: placed anywhere on the map. Extend broadcast radius. More relays = harder to triangulate origin. Can be destroyed by enemies.
+- Frequency Traps: disguised as abandoned broadcasts. Enemy attempts to tune in, triggers trap that exposes THEIR location to you.
+- Jammer Arrays: defensive base structures. Scramble incoming decode attempts. Upgradeable — maxed jammer gives attackers a 90-second 8-layer decode puzzle.
+- Listening Posts: small field outposts. Passively record nearby broadcasts while player is offline. Player logs in to hear recorded fragments.
+- Power System: string cables between rooms to power lights, defenses, main radio. Enemies can cut power lines during raids. Player must rewire mid-fight.
+- Stash Rooms: hidden compartments behind false walls. Raiders must physically find loot — it is never auto-highlighted.
+
+LAYER 3 — THE SIGNAL ROOM:
+The heart of every base. Contains the main radio. If an enemy reaches this room and holds it for 60 uninterrupted seconds, they can broadcast as the defending player — send fake messages to allies, manipulate their network, issue false orders. Defending this room is the most critical objective in any raid.
+
+——————————————————————————————
+THE CONTACT SYSTEM — THREE OPTIONS
+——————————————————————————————
+When a player detects another player's frequency, they have exactly three choices:
+
+OPTION 1 — LISTEN SILENTLY:
+Monitor their broadcast without revealing yourself. Over time you learn their broadcast patterns (when they go quiet = when they're vulnerable), their ally network (who they talk to), and their emotional state. Risk: staying tuned to an active frequency slowly raises your own Static Level. Intelligence has a cost.
+
+OPTION 2 — RESPOND:
+Open a channel. Initiates contact. Options include:
+- Trade Window: offer parts, blueprints, relay tower access, or frequency intel
+- Frequency Share: give them your exact dial position (this is trust — they can now always find you)
+- Alliance Pact: formal in-game agreement. Breaking an Alliance Pact triggers a Traitor Signal — broadcasts your betrayal on your frequency for 10 minutes. Everyone in range knows. Reputation is permanent and visible.
+Reputation system: players who betray often become hunted. Players who keep their word receive better trade pricing, more alliance offers, and priority intel from NPCs.
+
+OPTION 3 — JAM THEIR SIGNAL:
+Three jamming modes:
+- Soft Jam: gentle interference. Looks like weather or distance. Target may not even notice. Used for probing without starting war.
+- Hard Jam: full broadcast disruption. Target's allies lose contact with them for 3 minutes. Coordinated team hard jams can fully isolate a player before a raid.
+- Spoof Jam: advanced. Jam target while broadcasting as one of their known allies. Feed false information. If discovered, full war begins and your frequency is permanently flagged as hostile in the target's network.
+
+——————————————————————————————
+COMBAT — PUZZLE-GATED WARFARE
+——————————————————————————————
+Players CANNOT attack each other without first completing a 3-stage Tuning Sequence. Combat cannot be triggered by proximity alone.
+
+STAGE 1 — LOCATE:
+Target's exact tower position is hidden. Attacker must place 2 Signal Detectors at different map positions and wait for the target to broadcast. Detectors triangulate the source. This takes 10-15 real minutes of target activity. If target goes silent, trace is lost. Patience required.
+
+STAGE 2 — DECODE:
+Once located, attacker intercepts the frequency. It is encrypted. Decode Puzzle: match sequences of signal patterns in correct order under time limit. Difficulty scales with target's Jammer Array upgrade level. Base difficulty: 3 layers, 3 minutes. Max difficulty: 8 layers, 90 seconds. Failure alerts the target: "Intrusion detected on frequency [X]." They now know someone is coming.
+
+STAGE 3 — LOCK ON:
+Attacker has 60 seconds to physically move within range of target tower while maintaining the lock. Breaking line-of-sight with relay points drops the lock. Approach requires cover, pre-placed relays, or teammate distraction. Only when all 3 stages complete does combat physically unlock.
+
+COMBAT MECHANICS:
+- Cover-based gunfight. Ammo is scarce. Every fight is earned and matters.
+- Radio remains active during combat. Players can:
+  * Broadcast fake retreat signals to bait enemies into traps
+  * Jam enemy team comms (teammates lose coordination)
+  * Call Signal Strike: allied players remotely overload a nearby relay tower, creating EMP burst in area
+- Betrayal mid-fight triggers Traitor Signal (see above)
+
+TEAM FORMATS:
+- 1v1, 2v2, 3v3, or lopsided (1v2, 1v3) — all supported
+- Teams form through Alliance Pacts. Shared frequency channels for team comms.
+
+——————————————————————————————
+THE DEAD SIGNAL — WHEN A PLAYER LEAVES
+——————————————————————————————
+If a player disconnects or leaves mid-match, their tower does not disappear. It becomes a Dead Signal — an automated ghost broadcast looping their last known voice, last coordinates, last trade offer. Enemies cannot immediately tell if it's live or dead.
+
+Remaining allied player can HIJACK the Dead Signal. Hijacking grants:
+- Phantom Presence: enemies' AI behavior shifts — they play cautiously assuming 2 opponents are still active
+- Ghost Traps: route dead frequency to lure enemies toward booby-trapped zones in the base
+- Overclock: temporarily merge both towers' signal power. Massive radius boost + combat stat increase for 5 minutes. One-time use.
+
+A player left 1v2 after hijack has real tools to win. Not guaranteed — but genuinely possible. The underdog has agency.
+
+——————————————————————————————
+WIN CONDITION
+——————————————————————————————
+Hold the Central Frequency Tower — located at the exact center of the map — for 10 continuous minutes. The tower is unholdable without defending it. Every remaining faction can attempt to puzzle-lock onto the holder and attack. Even with 9 minutes held, a successful Tuning Sequence + raid resets the clock. No lead is safe. The game ends on the 10th minute of unbroken control.
+
+Secondary win condition (solo mode): outlast all other players by being the last active frequency on the map.
+
+——————————————————————————————
+TONE & ART DIRECTION
+——————————————————————————————
+Dark, grounded, melancholic. Not cartoonish. The world feels genuinely lost. Color palette: washed-out grays, deep greens, amber emergency lighting, flickering CRT screens. Audio design is central — the sound of static, distant broadcasts, humming machinery, and rare moments of pre-war music are as important as any visual. The game should feel like loneliness interrupted by brief, intense human connection.
